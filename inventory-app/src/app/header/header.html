@@ -1,0 +1,16 @@
+<div class="bg-gray-100 h-[90px] w-auto flex justify-between items-center border-b-2 shadow-md">
+    <div class="px-10">
+        <h2 class="font-semibold text-3xl">Inventory Store</h2>
+    </div>
+
+    <div class="flex px-10  gap-5">
+        <div class="flex gap-5 items-center">
+        <a routerLink="/" routerLinkActive="underline" [routerLinkActiveOptions]="{ exact: true }" class="hover:cursor-pointer">Home</a>
+        <a routerLink="/products" routerLinkActive="underline" [routerLinkActiveOptions]="{ exact: true }" class="hover:cursor-pointer">Products</a>
+        <a routerLink="/about" routerLinkActive="underline" [routerLinkActiveOptions]="{ exact: true }" class="hover:cursor-pointer">About</a>
+        </div>
+        <div *ngIf="isHomeRoute()">
+      <button (click)="onAddProduct()" class="bg-black text-white px-3 py-2 rounded-md">Add Product</button>
+    </div>
+    </div>
+</div>

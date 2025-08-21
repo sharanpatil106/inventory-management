@@ -1,0 +1,13 @@
+<app-header (addProductClicked)="openForm()"></app-header>
+<app-dashboard></app-dashboard>
+<app-product-table (editItem)="openForm($event)"></app-product-table>
+<router-outlet></router-outlet>
+
+<div *ngIf="showForm" class="fixed inset-0 flex items-center justify-center bg-black bg-opacity-50 z-50">
+  <div class="bg-white rounded-2xl shadow-xl w-full max-w-4xl mx-4">
+    <app-add-item-form
+      [itemToEdit]="itemToEdit"
+      (formClosed)="closeForm()">
+    </app-add-item-form>
+  </div>
+</div>
